@@ -46,7 +46,7 @@ Kleine Textänderungen können auch direkt in der jeweiligen `index.html` gemach
 
 ## Domain
 
-`CNAME` enthält `lp-partners.ch` für GitHub Pages. DNS (bei Hostpoint) für GitHub Pages:
+Die Datei `CNAME` (Inhalt `lp-partners.ch`) kommt erst beim Domain-Umzug dazu, sonst leitet die Vorschau auf github.io schon auf lp-partners.ch um. DNS (bei Hostpoint) für GitHub Pages:
 
 - `A @` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
 - `CNAME www` → `lebenschweiz.github.io.`
